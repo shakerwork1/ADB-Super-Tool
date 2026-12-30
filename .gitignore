@@ -1,0 +1,30 @@
+# Downloaded tools (run Setup.bat to fetch them locally)
+/tools/
+*.exe
+*.dll
+
+# Archives and device data that must never be committed
+*.zip
+*.7z
+*.rar
+*.apk
+*.apks
+*.ab
+*.tar
+*.tar.gz
+
+# Local logs, state and test output
+*.log
+/out/
+/output/
+/temp/
+/tmp/
+
+# Editor / OS junk
+.vs/
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
